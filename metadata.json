@@ -1,0 +1,6 @@
+{
+  "name": "RankedTech - Premium Game Top Up Platform",
+  "description": "Platform top up game tercepat, terpercaya, dan instant 24/7 dengan harga terbaik dan metode pembayaran lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
